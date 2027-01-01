@@ -1,10 +1,29 @@
 {
   "publisher": "Tebiz Group",
   "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
   "repo": "tebiz-rynok-bkm",
+  "slug": "tebiz-rynok-bkm",
   "hub": "Бурильной техники",
   "title": "Анализ рынка БКМ в России",
   "url": "https://tebiz.ru/mi/rynok-bkm-v-rossii",
-  "version": "2026.1",
-  "generated_at": "2026-12-29T17:21:21+00:00"
+  "description": "",
+  "version": "2027.1",
+  "generated_at": "2027-01-01T17:31:21+00:00",
+  "market": {
+    "growth_tag": "Растущий",
+    "import_trend": true,
+    "forecast_tag": "Умеренно позитивный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": []
+  }
 }
